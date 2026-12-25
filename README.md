@@ -2,8 +2,8 @@
 
 # Chiaki+
 
-PlayStation Remote Play for Windows, for PS4 and PS5. Based on
-[chiaki-ng](https://github.com/chiaki-ng/chiaki-ng) by Street Pea, which is a fork of
+PlayStation Remote Play for Windows, for PS4 and PS5. A fork of
+[chiaki-ng](https://github.com/chiaki-ng/chiaki-ng) by Street Pea, which is itself a fork of
 Chiaki by Florian Markl.
 
 Chiaki+ adds FSR upscaling, VFG frame generation, a redesigned interface that works fully
