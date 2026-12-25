@@ -9,7 +9,7 @@ Chiaki by Florian Markl.
 Chiaki+ adds FSR upscaling, VFG frame generation, a redesigned interface that works fully
 with a controller, one-file settings backup and updates from inside the app.
 
-## Install
+# Install
 
 1. Download `Chiaki-Plus-…-windows-x64.zip` from the [latest release](../../releases/latest).
 2. Extract it into a new folder and run `chiaki.exe`.
