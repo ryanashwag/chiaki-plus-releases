@@ -19,10 +19,18 @@ start. Later versions show "Update available" on the home screen.
 
 ## Frame generation (VFG)
 
-VFG needs `nvVFXVideoFrameGeneration.dll` from the NVIDIA Video Effects SDK. NVIDIA does not
-allow others to share it, so it is not in the download. If your license covers your use, copy
-the file from your own SDK to `runtime/amd-vfg` in the Chiaki+ folder and restart the app.
-Everything else works without it.
+VFG turns 30 fps into 60 fps, or 90 fps with the experimental 3x setting, on AMD graphics
+cards. It needs one file from NVIDIA, `nvVFXVideoFrameGeneration.dll`, which is not in the
+download. Set it up in the app:
+
+1. Open **Settings > Video > Video frame generation**.
+2. Choose **Download** to get NVIDIA's own package (416 MB).
+3. Choose **Choose file** and pick the downloaded package. Chiaki+ takes out the file, checks
+   it and puts it in place.
+
+Then stream in 1080p at 30 fps without HDR, open the stream menu, choose **FG** and turn VFG
+on. NVIDIA's license allows its file only on systems with NVIDIA hardware, so read the license
+in the package and decide whether you may use it. Everything else works without it.
 
 ## Source code and license
 
