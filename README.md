@@ -1,4 +1,4 @@
-<img src="icon.png" width="96" alt="">
+<img src="icon.png" width="96" align="middle" alt=""> <img src="banner.png" width="85%" align="middle" alt="Chiaki+ banner">
 
 # Chiaki+
 
