@@ -28,9 +28,6 @@ graphics cards and needs one NVIDIA file that isn't included.
 
 Stream in 1080p, 30 fps, HDR off, then turn on VFG under **FG** in the stream menu.
 
-NVIDIA's license only allows this file on systems with NVIDIA hardware. Check it before you
-use it. The rest of Chiaki+ works without VFG.
-
 ## Source code and license
 
 Each release has a source ZIP with the complete code of that version. Chiaki+ is licensed
