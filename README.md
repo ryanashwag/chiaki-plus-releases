@@ -22,11 +22,12 @@ start. Later versions show "Update available" on the home screen.
 Get 60 fps from a 30 fps stream, or 90 fps with the experimental 3x setting. VFG runs on AMD
 graphics cards and needs one NVIDIA file that isn't included.
 
-1. Go to **Settings > Video > Video frame generation**.
+1. Go to **Settings > Picture > NVIDIA frame generation**.
 2. Click **Download** (416 MB, from NVIDIA).
 3. Click **Choose file** and select what you downloaded.
 
-Stream in 1080p, 30 fps, HDR off, then turn on VFG under **FG** in the stream menu.
+Stream in 1080p, 30 fps, HDR off. Press Ctrl+O, open **Motion and upscaling**, choose **VFG** under
+**More options** and set **Frame generation** to **2×**.
 
 ## Source code and license
 
