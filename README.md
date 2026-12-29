@@ -1,4 +1,4 @@
-<img src="icon.png" width="96" alt="">
+![Chiaki+](images/banner.png)
 
 # Chiaki+
 
