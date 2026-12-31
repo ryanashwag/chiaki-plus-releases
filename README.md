@@ -77,7 +77,9 @@ Press **Ctrl+O** and open **Motion and upscaling**.
 
 ## Frame generation
 
-Frame generation needs a 30 fps stream without HDR. Start with 1080p.
+Start with 1080p, 60 fps, without HDR. Frame generation finds the repeated pictures of a 30 fps
+game by itself. Games running at 60 fps are usually left as they are. If one looks choppy, turn
+frame generation off. It adds roughly 30 to 35 ms of delay. A 30 fps stream also works.
 
 | Generator | Needs | Result |
 | --- | --- | --- |
@@ -133,6 +135,9 @@ The program is `build-clean/gui/chiaki.exe`. VFG needs a separate bridge, see
 - [chiaki-ng](https://github.com/chiaki-ng/chiaki-ng) by Street Pea and contributors
 - [Chiaki](https://git.sr.ht/~thestr4ng3r/chiaki), the original, by Florian Märkl
 - [Veyra](https://github.com/Likely7/Veyra-NRVideo), the source of the VFG shaders and bridge (GPL v3)
+- [PushFPS](https://github.com/DosukaSOL/PushFPS) by DosukaSOL and contributors, the origin of HUD Lock in **Protect HUD** (GPL v3)
+- [MWSR](https://github.com/linckosz/moonlight-web) by Bruno Martin (MIT)
+- [ArtCNN](https://github.com/Artoriuz/ArtCNN) by Joao Chrisostomo and Kacper Michajłow (MIT)
 
 ## License
 
